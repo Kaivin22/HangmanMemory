@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#B0E4F4"
+    android:orientation="vertical"
+    android:padding="10dp">
+
+    <!-- Header với thời gian và số lần sai -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/tvTime"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/time_remaining"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/tvWrongAttempts"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="@string/wrong_attempts"
+            android:textSize="16sp" />
+
+    </LinearLayout>
+
+    <!-- Hình hangman -->
+    <ImageView
+        android:id="@+id/hangmanImage"
+        android:layout_width="100dp"
+        android:layout_height="150dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_margin="10dp"
+        android:contentDescription="@string/hangman_image"
+        android:src="@drawable/ha4" />
+
+    <!-- GridLayout cho các card -->
+    <GridLayout
+        android:id="@+id/gridLayout"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <!-- Nút điều khiển - SỬA LẠI PHẦN NÀY -->
+    <LinearLayout
+        style="?android:attr/buttonBarStyle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnPause"
+            style="?android:attr/buttonBarButtonStyle"
+            android:layout_width="wrap_content"
+            android:layout_height="50dp"
+            android:layout_margin="8dp"
+            android:backgroundTint="#8BC34A"
+            android:minWidth="120dp"
+            android:text="@string/pause"
+            android:textSize="16sp" />
+
+        <Button
+            android:id="@+id/btnExit"
+            style="?android:attr/buttonBarButtonStyle"
+            android:layout_width="wrap_content"
+            android:layout_height="50dp"
+            android:layout_margin="8dp"
+            android:backgroundTint="#FFC107"
+            android:minWidth="120dp"
+            android:text="@string/exit"
+            android:textSize="16sp" />
+
+    </LinearLayout>
+
+</LinearLayout>

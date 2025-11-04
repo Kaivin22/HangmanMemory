@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">HangmanMemory2</string>
+    <string name="select_difficulty">Chọn mức độ khó</string>
+    <string name="easy">Dễ</string>
+    <string name="medium">Trung bình</string>
+    <string name="hard">Khó</string>
+    <string name="time_remaining">Thời gian còn lại: %d giây</string>
+    <string name="wrong_attempts">Số lần sai: %d/%d</string>
+    <string name="high_scores">Thành tích cao</string>
+    <string name="easy_score">Dễ: %d điểm</string>
+    <string name="medium_score">Trung bình: %d điểm</string>
+    <string name="hard_score">Khó: %d điểm</string>
+    <string name="no_scores">Chưa có thành tích</string>
+    <string name="time_format">Thời gian: %02d:%02d</string>
+    <string name="wrong_format">Sai: %d lần</string>
+    <string name="pause">Tạm dừng</string>
+    <string name="continue_game">Tiếp tục</string>
+    <string name="exit">Thoát</string>
+    <string name="hangman_image">Hình hangman</string>
+    <string name="card_image">Ảnh thẻ bài</string>
+    <string name="exit_game">Thoát game</string>
+    <string name="confirm_exit">Bạn có chắc muốn thoát game?</string>
+    <string name="yes">Có</string>
+    <string name="no">Không</string>
+    <string name="win_title">Chiến thắng!</string>
+    <string name="lose_title">Thua cuộc</string>
+    <string name="win_message">Chúc mừng bạn đã tìm thấy tất cả các cặp!</string>
+    <string name="lose_message">Hãy thử lại lần sau!</string>
+</resources>

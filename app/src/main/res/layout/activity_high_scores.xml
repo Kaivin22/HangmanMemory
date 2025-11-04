@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:gravity="center"
+    android:background="#BAC8D9">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Thành Tích Cao"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="40dp"
+        android:textColor="@color/black" />
+
+    <TextView
+        android:id="@+id/tvEasyScore"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Dễ: Chưa có thành tích"
+        android:textSize="18sp"
+        android:gravity="center"
+        android:padding="15dp"
+        android:background="@color/card_background"
+        android:layout_marginBottom="20dp" />
+
+    <TextView
+        android:id="@+id/tvMediumScore"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Trung bình: Chưa có thành tích"
+        android:textSize="18sp"
+        android:gravity="center"
+        android:padding="15dp"
+        android:background="@color/card_background"
+        android:layout_marginBottom="20dp" />
+
+    <TextView
+        android:id="@+id/tvHardScore"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Khó: Chưa có thành tích"
+        android:textSize="18sp"
+        android:gravity="center"
+        android:padding="15dp"
+        android:background="@color/card_background"
+        android:layout_marginBottom="40dp" />
+
+    <Button
+        android:id="@+id/btnBack"
+        android:layout_width="150dp"
+        android:layout_height="50dp"
+        android:text="Quay lại"
+        android:backgroundTint="#FF9800" />
+
+</LinearLayout>
