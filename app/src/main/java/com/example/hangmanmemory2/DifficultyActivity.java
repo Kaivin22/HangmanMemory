@@ -2,25 +2,33 @@ package com.example.hangmanmemory2;
 
 import android.content.Intent;
 import android.os.Bundle;
+import android.util.Log;
 import android.widget.Button;
+import android.widget.Toast;
 
-//import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
-//import androidx.core.graphics.Insets;
-//import androidx.core.view.ViewCompat;
-//import androidx.core.view.WindowInsetsCompat;
-//
-//import android.content.Intent;
-//import android.os.Bundle;
-//import android.widget.Button;
-//import androidx.appcompat.app.AppCompatActivity;
 
 public class DifficultyActivity extends AppCompatActivity {
+
+    private String playerName;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_difficulty);
+
+        // Nhận playerName từ MainActivity
+        playerName = getIntent().getStringExtra("playerName");
+
+        // Debug log
+        Log.d("DifficultyActivity", "Received playerName from Intent: " + playerName);
+
+        if (playerName == null) {
+            // Thử lấy từ SharedPreferences
+            SharedPreferencesHelper helper = new SharedPreferencesHelper(this);
+            playerName = helper.getCurrentPlayer();
+            Log.d("DifficultyActivity", "Got playerName from SharedPreferences: " + playerName);
+        }
 
         Button btnEasy = findViewById(R.id.btnEasy);
         Button btnMedium = findViewById(R.id.btnMedium);
@@ -34,9 +42,17 @@ public class DifficultyActivity extends AppCompatActivity {
     }
 
     private void startGame(int difficulty) {
-        Intent intent = new Intent(this, GameActivity.class);
-        intent.putExtra("DIFFICULTY", difficulty);
+        if (playerName == null || playerName.isEmpty()) {
+            // Nếu không có playerName, quay lại MainActivity
+            Toast.makeText(this, "Lỗi: Không tìm thấy người chơi. Vui lòng chọn lại.",
+                    Toast.LENGTH_SHORT).show();
+            finish();
+            return;
+        }
+
+        Intent intent = new Intent(DifficultyActivity.this, GameActivity.class);
+        intent.putExtra("difficulty", difficulty);
+        intent.putExtra("playerName", playerName);
         startActivity(intent);
-        finish(); // Đóng màn hình chọn độ khó sau khi chọn
     }
 }
